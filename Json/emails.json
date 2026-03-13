@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "content": "Salut,\n\nÇa fait un moment qu’on n’a pas pris le temps d’échanger tranquillement. Est-ce que tu serais disponible la semaine prochaine pour qu’on se voie autour d’un café ? J’aimerais aussi te parler de quelques idées que j’ai en tête pour la suite.\n\nÀ bientôt,\nAlex"
+  },
+  {
+    "id": 2,
+    "content": "Bonjour,\n\nSuite à notre échange téléphonique, je vous propose de nous rencontrer afin de discuter plus en détail de vos besoins. Seriez-vous disponible mardi ou jeudi en fin de matinée ?\n\nCordialement,\nMarie Dupont"
+  },
+  {
+    "id": 3,
+    "content": "Bonjour,\n\nVeuillez trouver ci-joint notre devis détaillé concernant la prestation de développement demandée. Ce devis inclut l’analyse, la conception et la phase de tests. Nous restons à votre disposition pour toute question.\n\nBien cordialement,\nService commercial"
+  },
+  {
+    "id": 4,
+    "content": "Coucou,\n\nJ’espère que tu vas bien ! On pourrait profiter de la semaine prochaine pour se voir et discuter un peu de ton projet, si ça te dit. Dis-moi quand tu es dispo.\n\nBisous"
+  },
+  {
+    "id": 5,
+    "content": "Madame, Monsieur,\n\nDans le cadre de notre démarche d’amélioration continue, nous souhaiterions organiser un rendez-vous afin d’évaluer les solutions que nous pourrions vous proposer. Cette rencontre n’implique aucun engagement de votre part.\n\nSincères salutations,\nL’équipe SolutionsPro"
+  },
+  {
+    "id": 6,
+    "content": "Bonjour,\n\nMerci pour votre message. Comme convenu, je vous transmets une première estimation budgétaire. Nous pourrons bien sûr ajuster cette proposition lors d’un prochain échange.\n\nCordialement,\nThomas"
+  },
+  {
+    "id": 7,
+    "content": "Salut,\n\nOn n’a pas encore fixé de date, mais ce serait bien qu’on se cale un moment pour en parler. Ce n’est pas urgent, juste histoire de voir comment on avance.\n\nÀ plus"
+  },
+  {
+    "id": 8,
+    "content": "Bonjour,\n\nNous serions ravis de vous présenter nos différentes offres lors d’un entretien. Cela nous permettra de mieux comprendre votre contexte et de vous orienter vers la solution la plus adaptée.\n\nBien cordialement,\nDépartement commercial"
+  },
+  {
+    "id": 9,
+    "content": "Hello,\n\nMerci encore pour hier, c’était vraiment sympa d’échanger sur tout ça. On se refait ça bientôt, peut-être la semaine prochaine si tu es libre ?\n\nBonne journée !"
+  },
+  {
+    "id": 10,
+    "content": "Bonjour,\n\nAfin de finaliser notre proposition, il serait pertinent d’organiser une réunion de cadrage. Cette réunion nous permettra de valider ensemble les objectifs et le périmètre.\n\nCordialement,\nClaire Martin"
+  },
+  {
+    "id": 11,
+    "content": "Salut,\n\nJe t’envoie quelques infos comme promis. Rien d’officiel pour l’instant, mais ça pourrait déboucher sur quelque chose d’intéressant si on prend le temps d’en discuter.\n\nÀ très vite"
+  },
+  {
+    "id": 12,
+    "content": "Madame, Monsieur,\n\nNotre société accompagne depuis plusieurs années des clients dans des projets similaires au vôtre. Nous serions heureux de pouvoir échanger afin de vous présenter notre approche et nos tarifs.\n\nRespectueusement,\nJean-Pierre Lefèvre"
+  }
+]
