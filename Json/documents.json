@@ -22,5 +22,6 @@
   { "id": 21, "title": "Doc - vision-language", "content": "Les modèles vision-language encodent image et texte, alignent les représentations et produisent une sortie textuelle." },
   { "id": 22, "title": "Message - rendez-vous mardi", "content": "Bonjour, peut-on se voir mardi à 14h pour discuter du projet ? J'aimerais valider le périmètre." },
   { "id": 23, "title": "Doc - API Ollama", "content": "Endpoints : /api/tags pour lister les modèles, /api/generate pour générer du texte, /api/embed pour des embeddings." },
-  { "id": 24, "title": "Note - préparation réunion", "content": "Préparer une réunion : ordre du jour, documents, objectifs, décisions attendues, suivi des actions." }
+  { "id": 24, "title": "Note - préparation réunion", "content": "Préparer une réunion : ordre du jour, documents, objectifs, décisions attendues, suivi des actions." },
+  { "id": 25, "title": "Stage", "content": "Stage au mcdonalds" }
 ]

@@ -54,7 +54,7 @@ def interpret_image(wrapper: OllamaWrapper, model: str, image_bytes: bytes) -> t
         image=image_bytes,
         image_mime_hint="image/jpeg",
         system=system_prompt,
-        options={"temperature": 0.1}  # Basse température pour une réponse plus déterministe
+        options={"temperature": 0.3} 
     )
 
     # Si la réponse est vide, on renvoie un message clair plutôt que rien.
